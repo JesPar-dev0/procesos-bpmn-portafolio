@@ -23,8 +23,6 @@ Proyectos universitarios en equipo (PUCP, 2026). Incluye análisis de procesos, 
 
 Mi parte en este avance: el mapa de procesos y el flujograma del proceso 2.
 
-Archivo: [proyecto-integrador-healthy-pets.pdf](healthy-pets/proyecto-integrador/proyecto-integrador-healthy-pets.pdf) (avance parcial, 22 páginas).
-
 ## Caso 2: Healthy Pets, automatización de exámenes de urgencia en Kissflow
 
 **Contexto.** Tomamos el subproceso "Realizar exámenes de urgencia" (parte del PR-05 Gestión de Emergencias). En una emergencia el médico decide desde el inicio si el paciente necesita análisis de sangre, ecografía o ambos, y cuando se piden los dos se hacen en paralelo. Antes los resultados quedaban en papel y no se registraban las horas, así que no había forma de medir cuánto se demoraba.
