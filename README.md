@@ -49,6 +49,34 @@ Archivos:
 
 Las capturas con datos de pacientes y propietarios no están en el repositorio.
 
+## Caso 3: Distribuidora Innovación S.A.C., gestión de pedidos (AS-IS y TO-BE)
+
+**Contexto.** Caso de estudio de la Práctica 3 (equipo de 4). Distribuidora Innovación es una distribuidora que recibe más de 500 pedidos diarios de unos 2 000 clientes, sobre todo bodegas, minimarkets y restaurantes. El proceso analizado es la gestión de pedidos. Lo lleva el Departamento de Ventas y el dueño del proceso es el Jefe de Ventas.
+
+**Cómo funciona hoy (AS-IS).** Los pedidos llegan por WhatsApp, teléfono, correo y en persona. El vendedor consulta el stock en un sistema que puede tener hasta 30 minutos de desfase y registra el pedido a mano. Si después aparece un error, tiene que llamar al cliente para corregirlo.
+
+**Brechas.**
+
+- El 8 % de los pedidos sale con algún error: cantidad, precio, producto o disponibilidad.
+- El orden de los pasos no ayuda: el pedido se registra antes de confirmar que hay stock.
+- Cada canal trae el pedido en un formato distinto y no hay un estándar.
+- El inventario que ve el vendedor puede estar atrasado hasta 30 minutos.
+- Cada error obliga al vendedor a volver a contactar al cliente, lo que es retrabajo puro.
+
+**Propuestas (TO-BE).**
+
+| Brecha | Propuesta |
+|---|---|
+| Se registra antes de validar disponibilidad | Reordenar el flujo: recibir el pedido por un solo canal, capturarlo con una plantilla estándar, revisar la disponibilidad con el cliente en línea, registrarlo con validaciones, enviarle un resumen, confirmar y reservar el stock |
+| Registro manual propenso a errores | Formulario de pedido en lugar del registro a mano, con control de calidad y un Pareto mensual de los errores |
+| Inventario desfasado hasta 30 minutos | Inventario en tiempo real desde una sola base de datos que descuenta el stock al registrar el pedido |
+| Muchos canales sin estándar | Un canal oficial (formulario web) y los demás solo como canales de asistencia |
+| Precios, cantidades o productos inválidos | Validaciones automáticas que bloquean precios o cantidades incorrectos y productos agotados |
+
+**Por qué Kaizen y no reingeniería.** El 92 % de los pedidos ya sale sin correcciones y las causas de los errores son puntuales y conocidas. Las mejoras piden poca inversión, no detienen la operación y se pueden hacer con los propios vendedores, así que tenía más sentido mejorar por pasos que rediseñar todo el proceso.
+
+Archivo: [gestion-pedidos-as-is-to-be.drawio](distribuidora-innovacion/gestion-pedidos-as-is-to-be.drawio), con dos páginas: AS-IS y TO-BE. Se abre en [app.diagrams.net](https://app.diagrams.net) o en draw.io de escritorio.
+
 ## Otros diagramas BPD
 
 Diagramas hechos para las prácticas del curso:
@@ -58,4 +86,4 @@ Diagramas hechos para las prácticas del curso:
 
 ## Herramientas
 
-BPMN 2.0, Bizagi (simulación del subproceso) y Kissflow (automatización low-code).
+BPMN 2.0, draw.io (AS-IS y TO-BE), Bizagi (simulación del subproceso) y Kissflow (automatización low-code).
