@@ -1,6 +1,6 @@
 # Portafolio de modelado de procesos (BPMN)
 
-Trabajos del curso Modelado y Automatización de Procesos Empresariales (MAPE) de la PUCP, ciclo 2026-2, hechos en el grupo 5 del horario 0782. Incluye análisis de procesos, diagramas BPD en BPMN 2.0 y la automatización de un subproceso en Kissflow.
+Proyectos universitarios en equipo (PUCP, 2026). Incluye análisis de procesos, diagramas BPD en BPMN 2.0 y la automatización de un subproceso en Kissflow.
 
 ## Caso 1: Veterinaria Healthy Pets (proyecto integrador)
 
@@ -23,7 +23,7 @@ Trabajos del curso Modelado y Automatización de Procesos Empresariales (MAPE) d
 
 Mi parte en este avance: el mapa de procesos y el flujograma del proceso 2.
 
-Archivo: [TA_EQ05_proyecto_integrador.pdf](healthy-pets/proyecto-integrador/TA_EQ05_proyecto_integrador.pdf) (avance parcial, 22 páginas).
+Archivo: [proyecto-integrador-healthy-pets.pdf](healthy-pets/proyecto-integrador/proyecto-integrador-healthy-pets.pdf) (avance parcial, 22 páginas).
 
 ## Caso 2: Healthy Pets, automatización de exámenes de urgencia en Kissflow
 
@@ -51,7 +51,7 @@ Las capturas con datos de pacientes y propietarios no están en el repositorio.
 
 ## Caso 3: Distribuidora Innovación S.A.C., gestión de pedidos (AS-IS y TO-BE)
 
-**Contexto.** Caso de estudio de la Práctica 3 (equipo de 4). Distribuidora Innovación es una distribuidora que recibe más de 500 pedidos diarios de unos 2 000 clientes, sobre todo bodegas, minimarkets y restaurantes. El proceso analizado es la gestión de pedidos. Lo lleva el Departamento de Ventas y el dueño del proceso es el Jefe de Ventas.
+**Contexto.** Caso de estudio en equipo de 4. Distribuidora Innovación es una distribuidora que recibe más de 500 pedidos diarios de unos 2 000 clientes, sobre todo bodegas, minimarkets y restaurantes. El proceso analizado es la gestión de pedidos. Lo lleva el Departamento de Ventas y el dueño del proceso es el Jefe de Ventas.
 
 **Cómo funciona hoy (AS-IS).** Los pedidos llegan por WhatsApp, teléfono, correo y en persona. El vendedor consulta el stock en un sistema que puede tener hasta 30 minutos de desfase y registra el pedido a mano. Si después aparece un error, tiene que llamar al cliente para corregirlo.
 
@@ -79,7 +79,7 @@ Archivo: [gestion-pedidos-as-is-to-be.drawio](distribuidora-innovacion/gestion-p
 
 ## Otros diagramas BPD
 
-Diagramas hechos para las prácticas del curso:
+Otros procesos modelados en BPD:
 
 - [Fiscalización de EPS (SUNASS)](otros-bpd/BPD_Fiscalizacion_EPS_SUNASS.png): proceso de la Dirección de Fiscalización y Sanción, con modalidad en sede o en campo, plazos, recordatorios e inicio de procedimiento sancionador.
 - [Distribución de periódicos (La Prensa)](otros-bpd/BPD_Distribucion_La_Prensa.svg): desde el análisis de ventas históricas y la pauta por sector hasta el despacho a transportistas y distribuidores.
