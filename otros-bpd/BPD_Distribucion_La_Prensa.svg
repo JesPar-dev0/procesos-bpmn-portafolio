@@ -1,0 +1,360 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3140" height="1260" viewBox="0 0 3140 1260">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker><marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff" stroke="#555"/></marker><marker id="mc" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6"><circle cx="5" cy="5" r="4" fill="#fff" stroke="#555"/></marker></defs>
+<rect width="3140" height="1260" fill="#fff"/>
+<rect x="20" y="10" width="620" height="22" fill="#1f3b6e"/>
+<text x="28" y="26" font-size="13" text-anchor="start" font-weight="bold" fill="#fff" font-family="Segoe UI,Arial">Business Process Diagram (BPD)</text>
+<rect x="20" y="32" width="120" height="18" fill="#dbe5f1" stroke="#888"/>
+<text x="24" y="45" font-size="10" text-anchor="start" font-weight="bold" fill="#222" font-family="Segoe UI,Arial">Organización:</text>
+<rect x="140" y="32" width="170" height="18" fill="#fff" stroke="#888"/>
+<text x="144" y="45" font-size="10" text-anchor="start" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">La Prensa</text>
+<rect x="310" y="32" width="130" height="18" fill="#dbe5f1" stroke="#888"/>
+<text x="314" y="45" font-size="10" text-anchor="start" font-weight="bold" fill="#222" font-family="Segoe UI,Arial"></text>
+<rect x="440" y="32" width="200" height="18" fill="#fff" stroke="#888"/>
+<text x="444" y="45" font-size="10" text-anchor="start" font-weight="normal" fill="#222" font-family="Segoe UI,Arial"></text>
+<rect x="20" y="50" width="120" height="18" fill="#dbe5f1" stroke="#888"/>
+<text x="24" y="63" font-size="10" text-anchor="start" font-weight="bold" fill="#222" font-family="Segoe UI,Arial">Área Responsable:</text>
+<rect x="140" y="50" width="170" height="18" fill="#fff" stroke="#888"/>
+<text x="144" y="63" font-size="10" text-anchor="start" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Distribución</text>
+<rect x="310" y="50" width="130" height="18" fill="#dbe5f1" stroke="#888"/>
+<text x="314" y="63" font-size="10" text-anchor="start" font-weight="bold" fill="#222" font-family="Segoe UI,Arial">Propietario del Proceso:</text>
+<rect x="440" y="50" width="200" height="18" fill="#fff" stroke="#888"/>
+<text x="444" y="63" font-size="10" text-anchor="start" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Gerente General</text>
+<rect x="20" y="68" width="120" height="18" fill="#dbe5f1" stroke="#888"/>
+<text x="24" y="81" font-size="10" text-anchor="start" font-weight="bold" fill="#222" font-family="Segoe UI,Arial">Código Proceso:</text>
+<rect x="140" y="68" width="170" height="18" fill="#fff" stroke="#888"/>
+<text x="144" y="81" font-size="10" text-anchor="start" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">DIS-001</text>
+<rect x="310" y="68" width="130" height="18" fill="#dbe5f1" stroke="#888"/>
+<text x="314" y="81" font-size="10" text-anchor="start" font-weight="bold" fill="#222" font-family="Segoe UI,Arial">Proceso:</text>
+<rect x="440" y="68" width="200" height="18" fill="#fff" stroke="#888"/>
+<text x="444" y="81" font-size="10" text-anchor="start" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Distribución de periódicos</text>
+<rect x="20" y="86" width="120" height="18" fill="#dbe5f1" stroke="#888"/>
+<text x="24" y="99" font-size="10" text-anchor="start" font-weight="bold" fill="#222" font-family="Segoe UI,Arial">Fecha Actualización:</text>
+<rect x="140" y="86" width="170" height="18" fill="#fff" stroke="#888"/>
+<text x="144" y="99" font-size="10" text-anchor="start" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Octubre 2026</text>
+<rect x="310" y="86" width="130" height="18" fill="#dbe5f1" stroke="#888"/>
+<text x="314" y="99" font-size="10" text-anchor="start" font-weight="bold" fill="#222" font-family="Segoe UI,Arial">Página:</text>
+<rect x="440" y="86" width="200" height="18" fill="#fff" stroke="#888"/>
+<text x="444" y="99" font-size="10" text-anchor="start" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">1/1</text>
+<rect x="20" y="110" width="3100" height="650" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<line x1="50" y1="110" x2="50" y2="760" stroke="#222"/>
+<text transform="translate(40,435.0) rotate(-90)" font-size="13" font-weight="bold" text-anchor="middle" font-family="Segoe UI,Arial">Proceso de distribución de periódicos – La Prensa</text>
+<line x1="80" y1="110" x2="80" y2="760" stroke="#222"/>
+<line x1="50" y1="230" x2="3120" y2="230" stroke="#222"/>
+<text transform="translate(68,170.0) rotate(-90)" font-size="11" text-anchor="middle" font-family="Segoe UI,Arial">Jefe de Distribución</text>
+<line x1="50" y1="390" x2="3120" y2="390" stroke="#222"/>
+<text transform="translate(68,310.0) rotate(-90)" font-size="11" text-anchor="middle" font-family="Segoe UI,Arial">Despachador de Distribución</text>
+<line x1="50" y1="490" x2="3120" y2="490" stroke="#222"/>
+<text transform="translate(68,440.0) rotate(-90)" font-size="11" text-anchor="middle" font-family="Segoe UI,Arial">Asistente de Producción</text>
+<line x1="50" y1="640" x2="3120" y2="640" stroke="#222"/>
+<text transform="translate(68,565.0) rotate(-90)" font-size="11" text-anchor="middle" font-family="Segoe UI,Arial">Cajero</text>
+<line x1="50" y1="760" x2="3120" y2="760" stroke="#222"/>
+<text transform="translate(68,700.0) rotate(-90)" font-size="11" text-anchor="middle" font-family="Segoe UI,Arial">Asistente de Almacén</text>
+<rect x="20" y="800" width="3100" height="260" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<line x1="50" y1="800" x2="50" y2="1060" stroke="#222"/>
+<text transform="translate(40,930.0) rotate(-90)" font-size="13" font-weight="bold" text-anchor="middle" font-family="Segoe UI,Arial">Empresa de Transporte</text>
+<line x1="80" y1="800" x2="80" y2="1060" stroke="#222"/>
+<line x1="50" y1="920" x2="3120" y2="920" stroke="#222"/>
+<text transform="translate(68,860.0) rotate(-90)" font-size="11" text-anchor="middle" font-family="Segoe UI,Arial">Programación</text>
+<line x1="50" y1="1060" x2="3120" y2="1060" stroke="#222"/>
+<text transform="translate(68,990.0) rotate(-90)" font-size="11" text-anchor="middle" font-family="Segoe UI,Arial">Transportista</text>
+<rect x="20" y="1100" width="3100" height="100" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<line x1="50" y1="1100" x2="50" y2="1200" stroke="#222"/>
+<text transform="translate(40,1150.0) rotate(-90)" font-size="13" font-weight="bold" text-anchor="middle" font-family="Segoe UI,Arial">Distribuidor</text>
+<circle cx="120" cy="170" r="13" fill="#eaf7e4" stroke="#3b8d1f" stroke-width="2"/>
+<circle cx="120" cy="170" r="7" fill="#fff" stroke="#333"/><path d="M120 165V170L124 172" stroke="#333" fill="none"/>
+<text x="120" y="196.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Semana previa</text>
+<text x="120" y="207.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">a la edición</text>
+<path d="M133 170 L158 170" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="160" y="148.0" width="105" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="165" y="158.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Usuario</text>
+<text x="212.5" y="171.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Analizar ventas</text>
+<text x="212.5" y="183.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">netas históricas</text>
+<path d="M265 170 L288 170" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="290" y="148.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="295" y="158.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Usuario</text>
+<text x="340.0" y="171.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Registrar pauta</text>
+<text x="340.0" y="183.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">por marca y sector</text>
+<path d="M390 170 L415 170" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<circle cx="430" cy="170" r="13" fill="#fdf6e3" stroke="#8a6d1f" stroke-width="1.3"/><circle cx="430" cy="170" r="10" fill="none" stroke="#8a6d1f" stroke-width="1"/>
+<circle cx="430" cy="170" r="7" fill="#fff" stroke="#333"/><path d="M430 165V170L434 172" stroke="#333" fill="none"/>
+<text x="430" y="202.0" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Día previo</text>
+<path d="M443 170 L468 170" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="470" y="148.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="475" y="158.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Usuario</text>
+<text x="520.0" y="171.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Revisar</text>
+<text x="520.0" y="183.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">pauta</text>
+<path d="M570 170 L601 170" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="620,153 637,170 620,187 603,170" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M614 164L626 176M626 164L614 176" stroke="#333" stroke-width="2"/>
+<text x="620" y="142.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">¿Requiere</text>
+<text x="620" y="153.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">ajuste?</text>
+<path d="M637 170 L658 170" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="647" y="162" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">Sí</text>
+<rect x="660" y="148.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="665" y="158.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Usuario</text>
+<text x="710.0" y="171.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Actualizar</text>
+<text x="710.0" y="183.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">cantidades</text>
+<path d="M620 187 L620 215 L800 215 L800 189" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="632" y="210" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">No</text>
+<path d="M760 170 L781 170" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="800,153 817,170 800,187 783,170" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M794 164L806 176M806 164L794 176" stroke="#333" stroke-width="2"/>
+<path d="M817 170 L860 170 L860 295" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<circle cx="860" cy="310" r="13" fill="#fdf6e3" stroke="#8a6d1f" stroke-width="1.3"/><circle cx="860" cy="310" r="10" fill="none" stroke="#8a6d1f" stroke-width="1"/>
+<circle cx="860" cy="310" r="7" fill="#fff" stroke="#333"/><path d="M860 305V310L864 312" stroke="#333" fill="none"/>
+<text x="860" y="343.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Día de</text>
+<text x="860" y="354.40000000000003" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">edición</text>
+<path d="M873 310 L891 310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="910,293 927,310 910,327 893,310" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M910 302V318M902 310H918" stroke="#333" stroke-width="2"/>
+<path d="M910 293 L910 275 L948 275" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="950" y="253.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="955" y="263.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Usuario</text>
+<text x="1000.0" y="276.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Generar guías</text>
+<text x="1000.0" y="288.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">de remisión</text>
+<path d="M910 327 L910 345 L948 345" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="950" y="323.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="955" y="333.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Usuario</text>
+<text x="1000.0" y="346.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Imprimir pauta</text>
+<text x="1000.0" y="358.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">de despacho</text>
+<path d="M1050 275 L1090 275 L1090 291" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M1050 345 L1090 345 L1090 329" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="1090,293 1107,310 1090,327 1073,310" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M1090 302V318M1082 310H1098" stroke="#333" stroke-width="2"/>
+<path d="M1107 310 L1128 310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="1130" y="288.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="1135" y="298.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Manual</text>
+<text x="1180.0" y="311.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Entregar documentos</text>
+<text x="1180.0" y="323.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">a Producción</text>
+<path d="M1230 310 L1251 310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="1270,293 1287,310 1270,327 1253,310" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M1270 302V318M1262 310H1278" stroke="#333" stroke-width="2"/>
+<path d="M1287 310 L1318 310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="1320" y="288.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="1325" y="298.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Usuario</text>
+<text x="1370.0" y="311.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Registrar cantidad</text>
+<text x="1370.0" y="323.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">de paquetes</text>
+<path d="M1270 327 L1270 440 L1298 440" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="1300" y="418.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="1305" y="428.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Manual</text>
+<text x="1350.0" y="441.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Imprimir</text>
+<text x="1350.0" y="453.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">periódicos</text>
+<path d="M1400 440 L1428 440" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="1430" y="418.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="1435" y="428.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Manual</text>
+<text x="1480.0" y="441.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Organizar paquetes</text>
+<text x="1480.0" y="453.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">por sector</text>
+<path d="M1530 440 L1580 440 L1580 327" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M1420 310 L1561 310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="1580,293 1597,310 1580,327 1563,310" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M1580 302V318M1572 310H1588" stroke="#333" stroke-width="2"/>
+<path d="M1597 310 L1618 310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="1620" y="288.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="1625" y="298.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Envío</text>
+<text x="1670.0" y="311.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Registrar solicitud</text>
+<text x="1670.0" y="323.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">de transporte</text>
+<path d="M1720 310 L1935 310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<circle cx="1950" cy="310" r="13" fill="#fdf6e3" stroke="#8a6d1f" stroke-width="1.3"/><circle cx="1950" cy="310" r="10" fill="none" stroke="#8a6d1f" stroke-width="1"/>
+<rect x="1944" y="306" width="12" height="8" fill="#fff" stroke="#333"/><path d="M1944 306L1950 311L1956 306" stroke="#333" fill="none"/>
+<text x="1950" y="273.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Unidad</text>
+<text x="1950" y="284.40000000000003" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">llegada</text>
+<path d="M1963 310 L1998 310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2000" y="288.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2005" y="298.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Envío</text>
+<text x="2050.0" y="311.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Entregar paquetes</text>
+<text x="2050.0" y="323.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">y guías</text>
+<path d="M2100 310 L2128 310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2130" y="288.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2135" y="298.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Servicio</text>
+<text x="2180.0" y="311.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Registrar salida</text>
+<text x="2180.0" y="323.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">de carga</text>
+<path d="M2230 310 L2275 310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<circle cx="2290" cy="310" r="13" fill="#fdf6e3" stroke="#8a6d1f" stroke-width="1.3"/><circle cx="2290" cy="310" r="10" fill="none" stroke="#8a6d1f" stroke-width="1"/>
+<rect x="2284" y="306" width="12" height="8" fill="#fff" stroke="#333"/><path d="M2284 306L2290 311L2296 306" stroke="#333" fill="none"/>
+<text x="2290" y="273.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Retorno del</text>
+<text x="2290" y="284.40000000000003" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">transportista</text>
+<path d="M2303 310 L2311 310" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="2330,293 2347,310 2330,327 2313,310" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M2330 302V318M2322 310H2338" stroke="#333" stroke-width="2"/>
+<path d="M2330 327 L2330 520 L2368 520" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M2347 310 L2350 310 L2350 700 L2368 700" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2370" y="498.0" width="95" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2375" y="508.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Manual</text>
+<text x="2417.5" y="521.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Contar</text>
+<text x="2417.5" y="533.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">dinero</text>
+<path d="M2465 520 L2488 520" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2490" y="498.0" width="95" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2495" y="508.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Usuario</text>
+<text x="2537.5" y="521.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Registrar pago</text>
+<text x="2537.5" y="533.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">del distribuidor</text>
+<path d="M2585 520 L2606 520" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="2625,503 2642,520 2625,537 2608,520" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M2619 514L2631 526M2631 514L2619 526" stroke="#333" stroke-width="2"/>
+<text x="2625" y="492.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">¿Dinero</text>
+<text x="2625" y="503.40000000000003" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">incompleto?</text>
+<path d="M2642 520 L2663 520" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="2652" y="512" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">Sí</text>
+<rect x="2665" y="498.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2670" y="508.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Envío</text>
+<text x="2715.0" y="521.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Emitir nota débito</text>
+<text x="2715.0" y="533.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">(dinero)</text>
+<path d="M2625 537 L2625 562 L2810 562 L2810 539" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="2638" y="557" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">No</text>
+<path d="M2765 520 L2791 520" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="2810,503 2827,520 2810,537 2793,520" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M2804 514L2816 526M2816 514L2804 526" stroke="#333" stroke-width="2"/>
+<path d="M2827 520 L2990 520 L2990 593" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2790" y="583.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2795" y="593.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Envío</text>
+<text x="2840.0" y="606.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Emitir nota débito</text>
+<text x="2840.0" y="618.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">(devoluciones)</text>
+<rect x="2370" y="678.0" width="95" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2375" y="688.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Manual</text>
+<text x="2417.5" y="701.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Contar periódicos</text>
+<text x="2417.5" y="713.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">devueltos</text>
+<path d="M2465 700 L2488 700" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2490" y="678.0" width="95" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2495" y="688.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Usuario</text>
+<text x="2537.5" y="701.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Registrar devol.</text>
+<text x="2537.5" y="713.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">por fecha</text>
+<path d="M2585 700 L2608 700" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2610" y="678.0" width="95" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2615" y="688.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Servicio</text>
+<text x="2657.5" y="701.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Contrastar con</text>
+<text x="2657.5" y="713.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">transportista</text>
+<path d="M2705 700 L2726 700" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="2745,683 2762,700 2745,717 2728,700" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M2739 694L2751 706M2751 694L2739 706" stroke="#333" stroke-width="2"/>
+<text x="2745" y="678.0" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">¿Diferencia?</text>
+<path d="M2745 683 L2745 605 L2788 605" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="2756" y="660" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">Sí</text>
+<path d="M2762 700 L2913 700" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<text x="2780" y="694" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">No</text>
+<path d="M2890 605 L2930 605 L2930 683" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="2930,683 2947,700 2930,717 2913,700" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M2924 694L2936 706M2936 694L2924 706" stroke="#333" stroke-width="2"/>
+<path d="M2947 700 L2990 700 L2990 627" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="2990,593 3007,610 2990,627 2973,610" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M2990 602V618M2982 610H2998" stroke="#333" stroke-width="2"/>
+<path d="M3007 610 L3053 610" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<circle cx="3070" cy="610" r="13" fill="#fbe3e3" stroke="#b02a2a" stroke-width="3.5"/>
+<text x="3070" y="636.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Distribución</text>
+<text x="3070" y="647.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">liquidada</text>
+<circle cx="1670" cy="860" r="13" fill="#eaf7e4" stroke="#3b8d1f" stroke-width="2"/>
+<rect x="1664" y="856" width="12" height="8" fill="#fff" stroke="#333"/><path d="M1664 856L1670 861L1676 856" stroke="#333" fill="none"/>
+<text x="1670" y="886.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Solicitud</text>
+<text x="1670" y="897.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">recibida</text>
+<path d="M1683 860 L1708 860" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="1710" y="838.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="1715" y="848.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Usuario</text>
+<text x="1760.0" y="861.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Programar unidad</text>
+<text x="1760.0" y="873.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">de transporte</text>
+<path d="M1810 860 L1835 860" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<circle cx="1850" cy="860" r="13" fill="#fdf6e3" stroke="#8a6d1f" stroke-width="1.3"/><circle cx="1850" cy="860" r="10" fill="none" stroke="#8a6d1f" stroke-width="1"/>
+<circle cx="1850" cy="860" r="7" fill="#fff" stroke="#333"/><path d="M1850 855V860L1854 862" stroke="#333" fill="none"/>
+<text x="1850" y="886.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">1 h antes</text>
+<text x="1850" y="897.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">del servicio</text>
+<path d="M1863 860 L1873 860" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<polygon points="1890,843 1907,860 1890,877 1873,860" fill="#fff6c9" stroke="#a88a00" stroke-width="1.3"/>
+<path d="M1890 852V868M1882 860H1898" stroke="#333" stroke-width="2"/>
+<path d="M1890 877 L1890 990 L1898 990" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<path d="M1907 860 L2175 860" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<circle cx="2190" cy="860" r="13" fill="#fdf6e3" stroke="#8a6d1f" stroke-width="1.3"/><circle cx="2190" cy="860" r="10" fill="none" stroke="#8a6d1f" stroke-width="1"/>
+<rect x="2184" y="856" width="12" height="8" fill="#fff" stroke="#333"/><path d="M2184 856L2190 861L2196 856" stroke="#333" fill="none"/>
+<text x="2190" y="828.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Salida de carga</text>
+<text x="2190" y="839.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">recibida</text>
+<path d="M2203 860 L2238 860" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2240" y="838.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2245" y="848.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Servicio</text>
+<text x="2290.0" y="861.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Registrar control</text>
+<text x="2290.0" y="873.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">de paquetes</text>
+<path d="M2340 860 L2775 860" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<circle cx="2790" cy="860" r="13" fill="#fdf6e3" stroke="#8a6d1f" stroke-width="1.3"/><circle cx="2790" cy="860" r="10" fill="none" stroke="#8a6d1f" stroke-width="1"/>
+<rect x="2784" y="856" width="12" height="8" fill="#fff" stroke="#333"/><path d="M2784 856L2790 861L2796 856" stroke="#333" fill="none"/>
+<text x="2790" y="828.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Nota de</text>
+<text x="2790" y="839.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">débito</text>
+<path d="M2803 860 L2828 860" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2830" y="838.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2835" y="848.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Servicio</text>
+<text x="2880.0" y="861.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Registrar descuento</text>
+<text x="2880.0" y="873.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">fin de mes</text>
+<path d="M2930 860 L2965 860" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<circle cx="2980" cy="860" r="13" fill="#fbe3e3" stroke="#b02a2a" stroke-width="3.5"/>
+<text x="2980" y="886.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Servicio</text>
+<text x="2980" y="897.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">liquidado</text>
+<rect x="1900" y="968.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="1905" y="978.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Envío</text>
+<text x="1950.0" y="991.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Enviar unidad</text>
+<text x="1950.0" y="1003.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">a La Prensa</text>
+<path d="M2000 990 L2028 990" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2030" y="968.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2035" y="978.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Recepción</text>
+<text x="2080.0" y="991.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Recibir paquetes</text>
+<text x="2080.0" y="1003.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">y guías</text>
+<path d="M2130 990 L2158 990" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2160" y="968.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2165" y="978.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Envío  |||</text>
+<text x="2210.0" y="991.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Entregar periódicos</text>
+<text x="2210.0" y="1003.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">al distribuidor</text>
+<path d="M2260 990 L2288 990" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2290" y="968.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2295" y="978.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Recepción  |||</text>
+<text x="2340.0" y="991.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Recibir sobrantes</text>
+<text x="2340.0" y="1003.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">y dinero</text>
+<path d="M2390 990 L2418 990" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2420" y="968.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2425" y="978.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Usuario  |||</text>
+<text x="2470.0" y="991.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Registrar datos</text>
+<text x="2470.0" y="1003.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">en tablet</text>
+<path d="M2520 990 L2548 990" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2550" y="968.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2555" y="978.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Envío</text>
+<text x="2600.0" y="991.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Entregar dinero</text>
+<text x="2600.0" y="1003.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">y devoluciones</text>
+<path d="M2650 990 L2687 990" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<circle cx="2700" cy="990" r="13" fill="#fbe3e3" stroke="#b02a2a" stroke-width="3.5"/>
+<text x="2700" y="1016.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Recorrido</text>
+<text x="2700" y="1027.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">completado</text>
+<circle cx="2210" cy="1150" r="13" fill="#eaf7e4" stroke="#3b8d1f" stroke-width="2"/>
+<rect x="2204" y="1146" width="12" height="8" fill="#fff" stroke="#333"/><path d="M2204 1146L2210 1151L2216 1146" stroke="#333" fill="none"/>
+<text x="2210" y="1176.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Periódicos</text>
+<text x="2210" y="1187.3999999999999" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">recibidos</text>
+<path d="M2223 1150 L2258 1150" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2260" y="1128.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2265" y="1138.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Envío</text>
+<text x="2310.0" y="1151.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Devolver sobrantes</text>
+<text x="2310.0" y="1163.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">y dinero</text>
+<path d="M2360 1150 L2388 1150" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<rect x="2390" y="1128.0" width="100" height="44" rx="7" fill="#e8f1fb" stroke="#2a6fb0" stroke-width="1.3"/>
+<text x="2395" y="1138.0" font-size="8" text-anchor="start" font-weight="normal" fill="#2a6fb0" font-family="Segoe UI,Arial">Manual</text>
+<text x="2440.0" y="1151.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Entregar a</text>
+<text x="2440.0" y="1163.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">canillitas</text>
+<path d="M2490 1150 L2527 1150" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#ar)"/>
+<circle cx="2540" cy="1150" r="13" fill="#fbe3e3" stroke="#b02a2a" stroke-width="3.5"/>
+<text x="2540" y="1176.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">Periódicos</text>
+<text x="2540" y="1187.3999999999999" font-size="9" text-anchor="middle" font-weight="normal" fill="#222" font-family="Segoe UI,Arial">en venta</text>
+<path d="M1670 332 L1670 845" fill="none" stroke="#555" stroke-width="1.1" stroke-dasharray="5 4" marker-start="url(#mc)" marker-end="url(#ma)"/>
+<text x="1625" y="558.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">Solicitud de</text>
+<text x="1625" y="569.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">transporte</text>
+<path d="M1950 968 L1950 325" fill="none" stroke="#555" stroke-width="1.1" stroke-dasharray="5 4" marker-start="url(#mc)" marker-end="url(#ma)"/>
+<text x="1990" y="558.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">Unidad de</text>
+<text x="1990" y="569.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">transporte</text>
+<path d="M2060 332 L2060 968" fill="none" stroke="#555" stroke-width="1.1" stroke-dasharray="5 4" marker-start="url(#mc)" marker-end="url(#ma)"/>
+<text x="2025" y="698.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">Paquetes</text>
+<text x="2025" y="709.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">y guías</text>
+<path d="M2190 332 L2190 845" fill="none" stroke="#555" stroke-width="1.1" stroke-dasharray="5 4" marker-start="url(#mc)" marker-end="url(#ma)"/>
+<text x="2215" y="578.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">Salida de</text>
+<text x="2215" y="589.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">carga</text>
+<path d="M2210 1012 L2210 1135" fill="none" stroke="#555" stroke-width="1.1" stroke-dasharray="5 4" marker-start="url(#mc)" marker-end="url(#ma)"/>
+<path d="M2310 1128 L2310 1012" fill="none" stroke="#555" stroke-width="1.1" stroke-dasharray="5 4" marker-start="url(#mc)" marker-end="url(#ma)"/>
+<path d="M2470 968 L2470 762" fill="none" stroke="#555" stroke-width="1.1" stroke-dasharray="5 4" marker-start="url(#mc)" marker-end="url(#ma)"/>
+<text x="2440" y="878.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">Registro</text>
+<text x="2440" y="889.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">tablet</text>
+<path d="M2600 968 L2600 560 L2310 560 L2310 325" fill="none" stroke="#555" stroke-width="1.1" stroke-dasharray="5 4" marker-start="url(#mc)" marker-end="url(#ma)"/>
+<text x="2560" y="588.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">Dinero y</text>
+<text x="2560" y="599.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">devoluciones</text>
+<path d="M2715 542 L2715 800 L2780 800 L2780 845" fill="none" stroke="#555" stroke-width="1.1" stroke-dasharray="5 4" marker-start="url(#mc)" marker-end="url(#ma)"/>
+<path d="M2840 627 L2840 780 L2795 780 L2795 845" fill="none" stroke="#555" stroke-width="1.1" stroke-dasharray="5 4" marker-start="url(#mc)" marker-end="url(#ma)"/>
+<text x="2880" y="768.6" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">Notas de</text>
+<text x="2880" y="779.4" font-size="9" text-anchor="middle" font-weight="normal" fill="#555" font-family="Segoe UI,Arial">débito</text>
+</svg>
