@@ -2,28 +2,64 @@
 
 Proyectos universitarios en equipo (PUCP, 2026). Incluye análisis de procesos, diagramas BPD en BPMN 2.0 y la automatización de un subproceso en Kissflow.
 
-## Caso 1: Veterinaria Healthy Pets (proyecto integrador)
+## Caso 1: Clínica veterinaria Healthy Pets
 
-**Contexto.** Healthy Pets VET E.I.R.L. es una clínica veterinaria de Los Olivos, Lima. Uno de sus objetivos estratégicos es reducir el tiempo de espera en recepción, consultorio y entrega de resultados de laboratorio. Analizamos dos procesos del área médica:
+Proyecto universitario en equipo de 4 (PUCP, 2026), en dos entregas, sobre una clínica veterinaria mediana de Los Olivos (Lima) con 2 médicos, 2 asistentes, 2 groomers, recepción y administración.
 
-- **PR-02 Atención Quirúrgica y Programación de Cirugías**, elegido por su impacto financiero y porque coordina recepción, área médica, área asistencial y administración.
-- **PR-03 Tratamiento Ambulatorio y Control de Inyectables**, el proceso que más se repite en el día a día.
+### Qué hicimos
 
-**Brechas encontradas y propuestas.**
+1. **Organización y mapa de procesos.** Organigrama y mapa con procesos estratégicos, operativos y de soporte. Se eligió el macroproceso de atención quirúrgica, que es la mayor fuente de ingresos.
+2. **Análisis de 4 procesos del área médica**, con ficha de caracterización, narrativa, tabla de actividades y diagrama:
+   - PR-02 Atención quirúrgica y programación de cirugías
+   - PR-03 Tratamiento ambulatorio y control de inyectables
+   - PR-04 Diagnóstico por imágenes (ecografía) y análisis clínicos
+   - PR-05 Gestión de emergencias y urgencias médicas
+3. **Brechas y mejoras** (ver tabla).
+4. **Simulación en Bizagi** del subproceso "Realizar exámenes de urgencia".
+5. **Indicadores** de seguimiento mensual para los 4 procesos.
 
-| Proceso | Brecha | Propuesta |
+### Mi parte
+
+- Elaboré el mapa de procesos y el diagrama del proceso de tratamiento ambulatorio (PR-03).
+- Modelé en BPMN el proceso de emergencias y urgencias (PR-05).
+- Hice la simulación del subproceso de exámenes de urgencia en Bizagi.
+
+### Brechas y mejoras propuestas
+
+| Proceso | Brecha | Mejora |
 |---|---|---|
-| PR-02 | El tipo de anestesia se define después de que el responsable firma y paga, lo que obliga a reprogramar y cobrar de nuevo | Evaluar la anestesia en la consulta y emitir un solo presupuesto quirúrgico |
-| PR-02 | La autorización quirúrgica existe solo en papel dentro del fólder de la historia clínica | Consentimiento digital y checklist preoperatorio |
-| PR-02 | No hay formato para registrar signos vitales y medicamentos durante la cirugía y la recuperación | Hoja de registro anestésico y de recuperación firmada |
-| PR-02 | Se exige el cobro y la firma antes del quirófano también en emergencias vitales | Protocolo "Fast-Track": el paciente entra primero y el trámite se hace en paralelo |
-| PR-03 | La historia clínica se busca en tarjetas, un Excel y fólderes físicos, con esperas de 15 a 40 minutos | Historia clínica electrónica |
-| PR-03 | El recordatorio de controles depende de una llamada manual | Recordatorios automáticos por WhatsApp Business |
-| PR-03 | Los inyectables se compran cuando ya faltan, sin punto de reorden | Control de inventario con stock mínimo y alertas |
+| Cirugías | El tipo de anestesia se define después de que el responsable firma y paga el 100 %; si hace falta anestesia inhalatoria hay otra fecha y otro cobro. | Evaluar la anestesia en la consulta y emitir un solo presupuesto. |
+| Cirugías | La autorización quirúrgica existe solo en papel. | Consentimiento digital y checklist antes de entrar a quirófano. |
+| Cirugías | No hay formato para registrar signos vitales y medicamentos durante la cirugía y la recuperación. | Hoja de registro anestésico y de recuperación. |
+| Cirugías | En emergencias se exige cobro y firma antes de operar. | Protocolo Fast-Track: el paciente entra de inmediato y recepción regulariza firma y cobro en paralelo. |
+| Inyectables | La historia clínica se busca en tarjetas, Excel y fólderes; la espera es de 15 a 40 min. | Historia clínica electrónica. |
+| Inyectables | Los recordatorios dependen de una llamada manual. | Recordatorios automáticos por WhatsApp Business. |
+| Inyectables | Se compra solo cuando ya falta un inyectable. | Inventario con stock mínimo y alertas. |
 
-Mi parte en este avance: el mapa de procesos y el flujograma del proceso 2.
+### Simulación del subproceso "Realizar exámenes de urgencia"
 
-## Caso 2: Healthy Pets, automatización de exámenes de urgencia en Kissflow
+![BPD del subproceso Realizar exámenes de urgencia](healthy-pets/automatizacion-kissflow/BPD_Realizar_examenes_urgencia.png)
+
+Escenario de 30 días con unas 3 emergencias por turno de 12 h (llegadas exponenciales, media de 240 min) y tiempos triangulares por actividad. Se recorrieron los 4 niveles de Bizagi y se compararon dos escenarios.
+
+| Indicador | 2 médicos | 1 médico |
+|---|---|---|
+| Tiempo promedio sin calendario | 45,6 min | 51,7 min |
+| Tiempo promedio con turno de 08:00 a 20:00 | 456,6 min | 535,4 min |
+| Utilización del médico (con turno) | 10,2 % | 20,3 % |
+
+- Un caso tarda en promedio 47 min (entre 34 y 63). La ecografía es la actividad más larga (22 min).
+- Con un solo médico la utilización se duplica y aparecen esperas, pero el tiempo sube poco: un médico alcanza para este volumen de emergencias.
+- El gran salto con calendario se debe a que las emergencias que llegan fuera del turno esperan a que empiece el siguiente.
+
+### Indicadores propuestos
+
+- Cirugías reprogramadas o con cobro adicional por anestesia: máximo 5 %.
+- Pacientes que completan los inyectables y asisten al control: mínimo 90 %.
+- Tiempo de entrega de resultados de exámenes de rutina: máximo 60 min.
+- Tiempo hasta iniciar la atención de una emergencia: máximo 5 min.
+
+### Automatización en Kissflow
 
 **Contexto.** Tomamos el subproceso "Realizar exámenes de urgencia" (parte del PR-05 Gestión de Emergencias). En una emergencia el médico decide desde el inicio si el paciente necesita análisis de sangre, ecografía o ambos, y cuando se piden los dos se hacen en paralelo. Antes los resultados quedaban en papel y no se registraban las horas, así que no había forma de medir cuánto se demoraba.
 
@@ -47,7 +83,7 @@ Archivos:
 
 Las capturas con datos de pacientes y propietarios no están en el repositorio.
 
-## Caso 3: Distribuidora Innovación S.A.C., gestión de pedidos (AS-IS y TO-BE)
+## Caso 2: Distribuidora Innovación S.A.C., gestión de pedidos (AS-IS y TO-BE)
 
 **Contexto.** Caso de estudio en equipo de 4. Distribuidora Innovación es una distribuidora que recibe más de 500 pedidos diarios de unos 2 000 clientes, sobre todo bodegas, minimarkets y restaurantes. El proceso analizado es la gestión de pedidos. Lo lleva el Departamento de Ventas y el dueño del proceso es el Jefe de Ventas.
 
