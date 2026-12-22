@@ -1,12 +1,27 @@
-# Portafolio de modelado de procesos (BPMN)
+# Modelado de procesos con BPMN
 
-Proyectos universitarios en equipo (PUCP, 2026). Incluye análisis de procesos, diagramas BPD en BPMN 2.0 y la automatización de un subproceso en Kissflow.
+Dos casos de análisis y mejora de procesos: una clínica veterinaria, donde simulé la atención de emergencias y luego la automatizamos, y una distribuidora, donde rediseñamos la toma de pedidos.
 
-## Caso 1: Clínica veterinaria Healthy Pets
+Proyectos universitarios en equipo (PUCP, 2026). Herramientas: BPMN 2.0, Bizagi, Kissflow y draw.io.
 
-Proyecto universitario en equipo de 4 (PUCP, 2026), en dos entregas, sobre una clínica veterinaria mediana de Los Olivos (Lima) con 2 médicos, 2 asistentes, 2 groomers, recepción y administración.
+## Clínica veterinaria Healthy Pets
 
-### Qué hicimos
+**El problema.** En una emergencia los resultados de los exámenes quedaban en papel y nadie registraba las horas, así que no había forma de saber cuánto tardaba la atención.
+
+**Mi parte.** Hice el mapa de procesos, el diagrama del tratamiento ambulatorio y el modelo BPMN de emergencias. Después simulé en Bizagi el subproceso "Realizar exámenes de urgencia".
+
+![BPD del subproceso Realizar exámenes de urgencia](healthy-pets/automatizacion-kissflow/BPD_Realizar_examenes_urgencia.png)
+
+**Resultado.**
+
+- En la simulación de 30 días un caso tarda 47 minutos en promedio, y un solo médico alcanza para el volumen de emergencias.
+- Automatizamos el subproceso en Kissflow, con ramas paralelas para análisis de sangre y ecografía. En 15 ejecuciones de prueba el promedio fue 46,3 minutos, casi igual a lo simulado, y el 87 % de los casos se atendió en menos de una hora.
+- Los exámenes combinados eran los más lentos (59 minutos), así que propusimos que el asistente prepare a la mascota mientras el médico toma la muestra.
+
+<img src="healthy-pets/automatizacion-kissflow/capturas/04_flujo_trabajo.png" alt="Flujo de trabajo en Kissflow con ramas paralelas" width="360">
+
+<details>
+<summary>Qué hicimos en el proyecto completo</summary>
 
 1. **Organización y mapa de procesos.** Organigrama y mapa con procesos estratégicos, operativos y de soporte. Se eligió el macroproceso de atención quirúrgica, que es la mayor fuente de ingresos.
 2. **Análisis de 4 procesos del área médica**, con ficha de caracterización, narrativa, tabla de actividades y diagrama:
@@ -18,13 +33,10 @@ Proyecto universitario en equipo de 4 (PUCP, 2026), en dos entregas, sobre una c
 4. **Simulación en Bizagi** del subproceso "Realizar exámenes de urgencia".
 5. **Indicadores** de seguimiento mensual para los 4 procesos.
 
-### Mi parte
+</details>
 
-- Elaboré el mapa de procesos y el diagrama del proceso de tratamiento ambulatorio (PR-03).
-- Modelé en BPMN el proceso de emergencias y urgencias (PR-05).
-- Hice la simulación del subproceso de exámenes de urgencia en Bizagi.
-
-### Brechas y mejoras propuestas
+<details>
+<summary>Brechas y mejoras propuestas</summary>
 
 | Proceso | Brecha | Mejora |
 |---|---|---|
@@ -36,9 +48,10 @@ Proyecto universitario en equipo de 4 (PUCP, 2026), en dos entregas, sobre una c
 | Inyectables | Los recordatorios dependen de una llamada manual. | Recordatorios automáticos por WhatsApp Business. |
 | Inyectables | Se compra solo cuando ya falta un inyectable. | Inventario con stock mínimo y alertas. |
 
-### Simulación del subproceso "Realizar exámenes de urgencia"
+</details>
 
-![BPD del subproceso Realizar exámenes de urgencia](healthy-pets/automatizacion-kissflow/BPD_Realizar_examenes_urgencia.png)
+<details>
+<summary>Simulación en Bizagi</summary>
 
 Escenario de 30 días con unas 3 emergencias por turno de 12 h (llegadas exponenciales, media de 240 min) y tiempos triangulares por actividad. Se recorrieron los 4 niveles de Bizagi y se compararon dos escenarios.
 
@@ -52,14 +65,20 @@ Escenario de 30 días con unas 3 emergencias por turno de 12 h (llegadas exponen
 - Con un solo médico la utilización se duplica y aparecen esperas, pero el tiempo sube poco: un médico alcanza para este volumen de emergencias.
 - El gran salto con calendario se debe a que las emergencias que llegan fuera del turno esperan a que empiece el siguiente.
 
-### Indicadores propuestos
+</details>
+
+<details>
+<summary>Indicadores propuestos</summary>
 
 - Cirugías reprogramadas o con cobro adicional por anestesia: máximo 5 %.
 - Pacientes que completan los inyectables y asisten al control: mínimo 90 %.
 - Tiempo de entrega de resultados de exámenes de rutina: máximo 60 min.
 - Tiempo hasta iniciar la atención de una emergencia: máximo 5 min.
 
-### Automatización en Kissflow
+</details>
+
+<details>
+<summary>Automatización en Kissflow</summary>
 
 **Contexto.** Tomamos el subproceso "Realizar exámenes de urgencia" (parte del PR-05 Gestión de Emergencias). En una emergencia el médico decide desde el inicio si el paciente necesita análisis de sangre, ecografía o ambos, y cuando se piden los dos se hacen en paralelo. Antes los resultados quedaban en papel y no se registraban las horas, así que no había forma de medir cuánto se demoraba.
 
@@ -83,7 +102,20 @@ Archivos:
 
 Las capturas con datos de pacientes y propietarios no están en el repositorio.
 
-## Caso 2: Distribuidora Innovación S.A.C., gestión de pedidos (AS-IS y TO-BE)
+</details>
+
+## Distribuidora Innovación: gestión de pedidos
+
+**El problema.** El 8 % de los pedidos salía con errores porque se registraban a mano y antes de confirmar el stock, que además podía estar atrasado 30 minutos.
+
+**La propuesta.** Un solo canal de pedidos con formulario, revisar el stock con el cliente antes de registrar y validaciones automáticas de precio y cantidad. Optamos por mejoras graduales (Kaizen) porque el 92 % de los pedidos ya salía bien.
+
+Modelo TO-BE (propuesto):
+
+![Modelo TO-BE](distribuidora-innovacion/to-be.png)
+
+<details>
+<summary>Detalle del caso: AS-IS, brechas y propuestas</summary>
 
 **Contexto.** Caso de estudio en equipo de 4. Distribuidora Innovación es una distribuidora que recibe más de 500 pedidos diarios de unos 2 000 clientes, sobre todo bodegas, minimarkets y restaurantes. El proceso analizado es la gestión de pedidos. Lo lleva el Departamento de Ventas y el dueño del proceso es el Jefe de Ventas.
 
@@ -109,15 +141,17 @@ Las capturas con datos de pacientes y propietarios no están en el repositorio.
 
 **Por qué Kaizen y no reingeniería.** El 92 % de los pedidos ya sale sin correcciones y las causas de los errores son puntuales y conocidas. Las mejoras piden poca inversión, no detienen la operación y se pueden hacer con los propios vendedores, así que tenía más sentido mejorar por pasos que rediseñar todo el proceso.
 
-Archivo: [gestion-pedidos-as-is-to-be.drawio](distribuidora-innovacion/gestion-pedidos-as-is-to-be.drawio), con dos páginas: AS-IS y TO-BE. Se abre en [app.diagrams.net](https://app.diagrams.net) o en draw.io de escritorio.
+Modelo AS-IS (cómo funciona hoy):
 
-## Otros diagramas BPD
+![Modelo AS-IS](distribuidora-innovacion/as-is.png)
+
+Archivo editable: [gestion-pedidos-as-is-to-be.drawio](distribuidora-innovacion/gestion-pedidos-as-is-to-be.drawio), con dos páginas: AS-IS y TO-BE. Se abre en [app.diagrams.net](https://app.diagrams.net) o en draw.io de escritorio.
+
+</details>
+
+## Otros diagramas
 
 Otros procesos modelados en BPD:
 
 - [Fiscalización de EPS (SUNASS)](otros-bpd/BPD_Fiscalizacion_EPS_SUNASS.png): proceso de la Dirección de Fiscalización y Sanción, con modalidad en sede o en campo, plazos, recordatorios e inicio de procedimiento sancionador.
 - [Distribución de periódicos (La Prensa)](otros-bpd/BPD_Distribucion_La_Prensa.svg): desde el análisis de ventas históricas y la pauta por sector hasta el despacho a transportistas y distribuidores.
-
-## Herramientas
-
-BPMN 2.0, draw.io (AS-IS y TO-BE), Bizagi (simulación del subproceso) y Kissflow (automatización low-code).
